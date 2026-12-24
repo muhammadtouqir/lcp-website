@@ -33,7 +33,7 @@ Static site for https://littlecomputerpeople.com.au, built with Eleventy from th
 - Keep the old page's Yoast title and description (`metaTitle` and `description` in the front matter).
 - Services & Rates sections are `<details>`, and the anchors `#acc1` to `#acc6` must keep working.
 - WCAG 2.2 AA, and Lighthouse 95 or more in every category.
-- Images: only those in use, in `src/images/`, with a clear file name and alt text. The build resizes them and converts them to WebP.
+- Images: only those in use, in `src/images/`, with a clear file name and alt text. The build resizes them and converts them to WebP. The header animation, `src/images/logo2.gif`, is the exception: keep it an animated GIF at `/wp-content/uploads/2019/07/logo2.gif`.
 - Both forms post to `src/server/contact-form.njk`, which becomes `/contact-form.php`. The two forms and the handler must agree on field names and on the 11 Issue options.
 
 ## Adding a News & Reviews article

@@ -35,7 +35,7 @@ RewriteRule ^(.*)$ {{ build.origin }}/$1 [R=301,L,NE]
 Header always set X-Robots-Tag "noindex, nofollow"
 {%- endif %}
 Header set Cache-Control "public, max-age=600"
-<FilesMatch "\.(css|js|woff2|webp|jpeg)$">
+<FilesMatch "\.(css|js|woff2|webp|jpeg|gif)$">
 Header set Cache-Control "public, max-age=31536000"
 </FilesMatch>
 # Browsers must always check for a new service worker, page and form.
