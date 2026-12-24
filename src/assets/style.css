@@ -52,8 +52,9 @@ figcaption { font-size: .875rem; }
 
 /* Header */
 .bar { display: flex; align-items: center; gap: 1rem 1.75rem; padding: .6rem 0; }
-.logo img { display: block; }
-.car { width: 250px; margin-right: auto; }
+.logo img { display: block; width: 131px; }
+.car { width: 251px; margin: 0 auto 0 .8rem; }
+.car img { display: block; }
 .phone { color: #0079b0; font-size: 1.5rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
 .phone .icon { color: var(--accent); margin-right: .25em; }
 .menu-button { font: 700 1rem "Open Sans", Arial, sans-serif; color: #fff; background: var(--primary); border: 0; border-radius: 4px; padding: .7em 1em; cursor: pointer; }
@@ -236,8 +237,12 @@ th { background: var(--pale); color: var(--primary); }
 .copyright { color: #fff; font-weight: 600; margin: 1.5rem 0 0; }
 
 @media (max-width: 1000px) {
-  .car { display: none; }
   .bar { flex-wrap: wrap; }
+  .bar::before { content: ""; order: 1; flex-basis: 100%; }
+  .bar > :not(.logo, .car) { order: 1; }
+  .logo img { width: 167px; }
+  .car { width: 43vw; margin: 0; }
+  .menu-button { margin-left: auto; }
   .logo { margin-right: auto; }
   .site-nav ul { justify-content: flex-start; }
   .hero-quote { flex-direction: column; align-items: stretch; }
@@ -248,6 +253,11 @@ th { background: var(--pale); color: var(--primary); }
   .cols-2.with-aside { grid-template-columns: 1fr; }
   .cols-4 { grid-template-columns: 1fr 1fr; }
   .cols-5 { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 767px) {
+  .car { display: none; }
+  .bar::before { content: none; }
+  .menu-button { margin-left: 0; }
 }
 @media (max-width: 1000px) and (scripting: enabled) {
   .site-nav.collapsible:not(.open) { display: none; }
@@ -273,4 +283,4 @@ th { background: var(--pale); color: var(--primary); }
   .footer-main nav ul { columns: 1; }
 }
 @media (max-width: 460px) { .form { grid-template-columns: 1fr; } .form .full, .quote-form p:last-child { grid-column: auto; } }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .car { visibility: hidden; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

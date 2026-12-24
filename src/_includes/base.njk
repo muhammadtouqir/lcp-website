@@ -34,7 +34,10 @@
 <header class="site-header" id="top">
 <div class="wrap bar">
 <a href="/" class="logo"><img src="/images/logo.png" alt="Little Computer People, Professional IT Solutions: home" loading="eager"></a>
-<img class="car" src="/assets/car.webp" alt="" width="496" height="99" eleventy:ignore>
+<picture class="car">
+<source srcset="/assets/car-still.webp" media="(prefers-reduced-motion: reduce)">
+<img src="/wp-content/uploads/2019/07/logo2.gif" alt="The Little Computer People car driving past trees and houses" width="496" height="99" loading="lazy" eleventy:ignore>
+</picture>
 <a class="phone" href="{{ site.phoneHref }}">{% icon "phone" %}{{ site.phone }}</a>
 <a class="btn btn-outline" href="{{ site.jobPortal }}">Job Entry Existing Clients</a>
 <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" hidden>{% icon "menu" %}Menu</button>
