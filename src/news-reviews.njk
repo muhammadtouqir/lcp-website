@@ -12,6 +12,7 @@ eleventyComputed:
   title: "News and Reviews{% if pagination.pageNumber %}, page {{ pagination.pageNumber + 1 }}{% endif %} - Little Computer People"
 ---
 {% from "article-card.njk" import articleCard %}
+<div class="news">
 <h1>News and Updates{% if pagination.pageNumber %}, page {{ pagination.pageNumber + 1 }}{% endif %}</h1>
 <div class="cards">
 {% for item in pagination.items %}{{ articleCard(item, 2) }}{% endfor %}
@@ -25,3 +26,4 @@ eleventyComputed:
 </ul>
 </nav>
 {% endif %}
+</div>

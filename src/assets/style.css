@@ -204,6 +204,9 @@ th { background: var(--pale); color: var(--primary); }
 .call-banner img { width: 130px; display: block; }
 .call-banner a { color: #fff; text-decoration: none; }
 
+.news { max-width: 940px; margin: 0 auto; }
+.news h1 { text-align: center; }
+.news .cards { gap: 35px 30px; }
 .pages ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
 .pages li { margin: 0; }
 .pages a { display: grid; place-items: center; min-width: 2.75rem; min-height: 2.75rem; border: 1px solid var(--line); border-radius: 4px; font-weight: 700; text-decoration: none; }
