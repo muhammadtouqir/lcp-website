@@ -1,0 +1,9 @@
+<form class="form" method="post" action="/contact-form.php">
+<input type="hidden" name="form" value="enquiry">
+<p class="trap" aria-hidden="true"><label for="enquiry-website">Leave this empty</label><input id="enquiry-website" name="website" tabindex="-1" autocomplete="off"></p>
+<p><label for="enquiry-name">Name</label><input id="enquiry-name" name="name" autocomplete="name" maxlength="100" required></p>
+<p><label for="enquiry-email">Email</label><input id="enquiry-email" name="email" type="email" autocomplete="email" maxlength="200" required></p>
+<p class="full"><label for="enquiry-phone">Phone number</label><input id="enquiry-phone" name="phone" type="tel" autocomplete="tel" pattern="[0-9()#&amp;+*\-=.\s]+" title="Only numbers and phone characters (#, -, *, etc) are accepted." maxlength="40" required></p>
+<p class="full"><label for="enquiry-message">Your IT problem</label><textarea id="enquiry-message" name="message" rows="5" maxlength="5000"></textarea></p>
+<p class="full"><button class="btn" type="submit">Send Your Details</button></p>
+</form>

@@ -1,0 +1,20 @@
+{
+  "name": "lcp-website",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "BUILD=test eleventy --serve",
+    "build:test": "BUILD=test eleventy --output=_site/test",
+    "build:live": "BUILD=live eleventy --output=_site/live",
+    "build": "npm run build:test && npm run build:live",
+    "check": "node scripts/check-build.mjs"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.2.0",
+    "@11ty/eleventy-img": "^7.1.1",
+    "@11ty/eleventy-plugin-rss": "^4.0.1"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Little Computer People",
+  "description": "Little Computer People focus on onsite IT solutions, remote and in-store repairs, networking, cloud, security and general IT provision in Sydney.",
+  "origin": "https://littlecomputerpeople.com.au",
+  "testOrigin": "https://test.littlecomputerpeople.com.au",
+  "phone": "1300 885 218",
+  "phoneHref": "tel:1300885218",
+  "enquiriesInbox": "admin@littlecomputerpeople.com.au",
+  "websiteSender": "website@littlecomputerpeople.com.au",
+  "facebook": "https://www.facebook.com/littlecomputerpeople/",
+  "jobPortal": "https://jobs.littlecomputerpeople.com.au/portal/login",
+  "remoteSupport": "https://little.screenconnect.com/",
+  "hours": { "days": "Monday to Friday", "text": "9am to 5pm", "opens": "09:00", "closes": "17:00" },
+  "prices": { "inStoreHour": "$99", "remoteHalfHour": "$60", "onsiteHomeHour": "$140", "onsiteBusinessHour": "$160", "callOut": "$55" },
+  "branches": {
+    "richmond": { "name": "Little Computer People Richmond", "street": "Shop 4, 223 Windsor St", "suburb": "Richmond", "postcode": "2753", "page": "/computer-repair-in-richmond/" },
+    "penrith": { "name": "Little Computer People Penrith", "street": "Suite 17, 458-470 High St", "suburb": "Penrith", "postcode": "2750", "page": "/computer-repair-in-penrith/" }
+  }
+}

@@ -1,0 +1,10 @@
+{% macro articleCard(item, level) %}
+<article class="card">
+<img src="/images/{{ item.data.image }}" alt="" sizes="(max-width: 700px) 100vw, 360px">
+<div class="card-body">
+<h{{ level }}><a href="{{ item.url }}">{{ item.data.title }}</a></h{{ level }}>
+<p>{{ item.data.excerpt }}</p>
+<p class="date"><time datetime="{{ item.date | isoDate }}">{{ item.date | longDate }}</time></p>
+</div>
+</article>
+{% endmacro %}

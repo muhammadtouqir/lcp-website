@@ -1,0 +1,9 @@
+{%- set organization = { "@type": "Organization", "@id": site.origin + "/#organization", "name": site.name, "url": site.origin + "/", "telephone": site.phone, "logo": site.origin + "/wp-content/uploads/2019/07/logo.png", "sameAs": [site.facebook] } -%}
+<script type="application/ld+json">{{ organization | withContext | json | safe }}</script>
+{%- for key in branches %}
+{%- set b = site.branches[key] %}
+<script type="application/ld+json">{{ { "@type": "LocalBusiness", "@id": site.origin + b.page + "#shop", "name": b.name, "url": site.origin + b.page, "telephone": site.phone, "email": site.enquiriesInbox, "image": site.origin + "/wp-content/uploads/2019/07/logo.png", "parentOrganization": { "@id": site.origin + "/#organization" }, "address": { "@type": "PostalAddress", "streetAddress": b.street, "addressLocality": b.suburb, "addressRegion": "NSW", "postalCode": b.postcode, "addressCountry": "AU" }, "openingHoursSpecification": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": site.hours.opens, "closes": site.hours.closes } } | withContext | json | safe }}</script>
+{%- endfor %}
+{%- if article %}
+<script type="application/ld+json">{{ { "@type": "BlogPosting", "headline": title, "description": excerpt, "datePublished": page.date | isoDate, "dateModified": (updated or page.date) | isoDate, "mainEntityOfPage": canonical, "image": (image | shareImage), "author": ({ "@type": "Person", "name": author } if author else { "@id": site.origin + "/#organization" }), "publisher": { "@id": site.origin + "/#organization" } } | withContext | json | safe }}</script>
+{%- endif %}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ metaTitle or title }}</title>
+<meta name="description" content="{{ description }}">
+{%- if not build.live or noindex %}
+<meta name="robots" content="noindex, nofollow">
+{%- endif %}
+{%- if not noindex %}
+<link rel="canonical" href="{{ canonical }}">
+<link rel="alternate" type="application/rss+xml" title="News &amp; Reviews" href="/feed.xml">
+<meta property="og:type" content="{{ 'article' if article else 'website' }}">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:locale" content="en_AU">
+<meta property="og:title" content="{{ metaTitle or title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:image" content="{{ (image or 'team.png') | shareImage }}">
+<meta name="twitter:card" content="summary_large_image">
+{% include "structured-data.njk" %}
+{%- endif %}
+<link rel="icon" href="/assets/cropped-New-Duncan-32x32.png" sizes="32x32">
+<link rel="icon" href="/assets/cropped-New-Duncan-192x192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/cropped-New-Duncan-180x180.png">
+<link rel="preload" href="/assets/fonts/open-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/roboto.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/style.css' | version }}">
+<script src="{{ '/assets/menu.js' | version }}" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header" id="top">
+<div class="wrap bar">
+<a href="/" class="logo"><img src="/images/logo.png" alt="Little Computer People, Professional IT Solutions: home" loading="eager"></a>
+<img class="car" src="/assets/car.webp" alt="" width="496" height="99" eleventy:ignore>
+<a class="phone" href="{{ site.phoneHref }}">{% icon "phone" %}{{ site.phone }}</a>
+<a class="btn btn-outline" href="{{ site.jobPortal }}">Job Entry Existing Clients</a>
+<button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" hidden>{% icon "menu" %}Menu</button>
+</div>
+<nav id="site-nav" class="site-nav" aria-label="Main">
+<ul class="wrap">
+{%- for item in menus.main %}
+<li><a href="{{ item.url }}"{% if item.url == page.url or (article and item.url == '/news-reviews/') %} aria-current="{{ 'page' if item.url == page.url else 'true' }}"{% endif %}>{{ item.label }}</a></li>
+{%- endfor %}
+</ul>
+</nav>
+</header>
+<main id="content" tabindex="-1">
+{{ content | safe }}
+</main>
+<footer class="site-footer">
+<div class="strip">
+<div class="wrap">
+<p>We’ll solve your IT problems</p>
+<img src="/images/duncan-headset.png" alt="">
+<p>Just call! <a href="{{ site.phoneHref }}">{{ site.phone }}</a></p>
+<a class="to-top" href="#top" aria-label="Back to top">{% icon "up" %}</a>
+</div>
+</div>
+<div class="wrap footer-main">
+<section class="footer-form" id="enquiry" aria-labelledby="enquiry-title">
+<h2 id="enquiry-title">Send us your details</h2>
+{% include "enquiry-form.njk" %}
+</section>
+<nav aria-label="Footer">
+<ul>
+{%- for item in menus.footer %}
+<li><a href="{{ item.url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+{%- endfor %}
+</ul>
+<p class="copyright">©{{ build.year }} Little Computer People</p>
+</nav>
+</div>
+</footer>
+</body>
+</html>

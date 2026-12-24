@@ -1,0 +1,45 @@
+---
+permalink: /.htaccess
+eleventyExcludeFromCollections: true
+---
+Options -Indexes
+DirectoryIndex index.html
+DirectorySlash Off
+ErrorDocument 404 /404.html
+AddType image/webp .webp
+AddType font/woff2 .woff2
+
+RewriteEngine On
+
+# Old addresses, from coverage.csv. Each goes straight to its final address, so there is only one hop.
+{% for r in redirects.byQuery -%}
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id|attachment_id)={{ r.id }}(&|$)
+RewriteRule ^(index\.php)?$ {{ build.origin }}{{ r.to }} [R=301,L,NE,QSD]
+{% endfor -%}
+{% for r in redirects.byPath -%}
+RewriteRule ^{{ r.pattern | safe }}$ {{ build.origin }}{{ r.to }} [R=301,L,NE]
+{% endfor %}
+# Folder addresses always end in a slash.
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^(.*[^/])$ {{ build.origin }}/$1/ [R=301,L]
+
+# https, and no www. Nginx handles https in front of Apache, so trust the header it passes on.
+RewriteCond %{HTTP_HOST} ^www\. [NC,OR]
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP_HOST} ^www\. [NC,OR]
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^(.*)$ {{ build.origin }}/$1 [R=301,L,NE]
+
+<IfModule mod_headers.c>
+{%- if not build.live %}
+Header always set X-Robots-Tag "noindex, nofollow"
+{%- endif %}
+Header set Cache-Control "public, max-age=600"
+<FilesMatch "\.(css|js|woff2|webp|jpeg)$">
+Header set Cache-Control "public, max-age=31536000"
+</FilesMatch>
+# Browsers must always check for a new service worker, page and form.
+<FilesMatch "^(sw\.js|contact-form\.php)$">
+Header set Cache-Control "no-cache"
+</FilesMatch>
+</IfModule>
