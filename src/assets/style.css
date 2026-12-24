@@ -191,7 +191,7 @@ th { background: var(--pale); color: var(--primary); }
 .facebook .icon { font-size: 1.8rem; }
 .call-banner { display: flex; align-items: center; flex-wrap: wrap; gap: .3em 1.2em; background: var(--primary); color: #fff; border-radius: var(--radius); padding: 0 1.5rem; margin: 2.5rem 0; font: 700 1.5rem Roboto, Arial, sans-serif; }
 .call-banner img { width: 130px; display: block; }
-.call-banner a { color: #fff; text-decoration: none; }
+.call-banner a { color: #fff; text-decoration: none; padding: .5rem 0; }
 
 .pages ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
 .pages li { margin: 0; }

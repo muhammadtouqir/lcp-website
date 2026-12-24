@@ -134,12 +134,12 @@ old_url,type,title,action,new_url,batch,status,note
 /news-reviews/why-wont-office-open/,News & Reviews,Why Won’t Office Open?,page,/news-reviews/why-wont-office-open/,6,pending,
 /contact/,Page,Contact Us,page,/contact/,1,done,
 /computers-repairs-for-home-users/,Page,Home Users,page,/computers-repairs-for-home-users/,2,done,
-/pc-and-mac-repairs-in-sydney/,Page,PC And Mac Repairs,page,/pc-and-mac-repairs-in-sydney/,3,pending,
+/pc-and-mac-repairs-in-sydney/,Page,PC And Mac Repairs,page,/pc-and-mac-repairs-in-sydney/,3,done,
 /services-rates/,Page,Services And Rates,page,/services-rates/,1,done,
 /news-reviews/,Page,News and Updates,page,/news-reviews/,2,done,
 /privacy-policy/,Page,Privacy Policy,page,/privacy-policy/,2,done,
 /terms-and-conditions/,Page,Terms and Conditions,page,/terms-and-conditions/,2,done,
-/smartphones-tablets/,Page,Smartphones & Tablets,page,/smartphones-tablets/,3,pending,
+/smartphones-tablets/,Page,Smartphones & Tablets,page,/smartphones-tablets/,3,done,
 /news-reviews/why-is-my-laptop-overheating-causes-warning-signs-and-how-to-fix-it/,News & Reviews,"Why Is My Laptop Overheating? Causes, Warning Signs and How to Fix It",page,/news-reviews/why-is-my-laptop-overheating-causes-warning-signs-and-how-to-fix-it/,6,pending,
 /news-reviews/is-summer-heat-damaging-your-computer-here-are-few-common-issues/,News & Reviews,Is Summer Heat Damaging Your Computer? Here are Few Common Issues,page,/news-reviews/is-summer-heat-damaging-your-computer-here-are-few-common-issues/,6,pending,
 /news-reviews/a-rough-month-for-australian-business-it-five-checks-to-run-this-week/,News & Reviews,A rough month for Australian business IT: five checks to run this week,page,/news-reviews/a-rough-month-for-australian-business-it-five-checks-to-run-this-week/,6,pending,
@@ -147,11 +147,11 @@ old_url,type,title,action,new_url,batch,status,note
 /news-reviews/christmas-photos-dont-lose-them/,News & Reviews,Christmas Photos: Don't Lose Them,page,/news-reviews/christmas-photos-dont-lose-them/,6,pending,
 /news-reviews/is-your-child-safe-online-a-parents-guide-to-parental-controls-in-2027/,News & Reviews,Is Your Child Safe Online? A Parent&#39;s Guide to Parental Controls in 2027,page,/news-reviews/is-your-child-safe-online-a-parents-guide-to-parental-controls-in-2027/,6,pending,
 /news-reviews/parents-guide-to-messenger-kids/,News & Reviews,Parents' Guide to Messenger Kids,page,/news-reviews/parents-guide-to-messenger-kids/,1,done,
-/cloud-solutions-in-sydney/,Page,Cloud Solutions,page,/cloud-solutions-in-sydney/,3,pending,
-/backup-and-hard-drive-recovery/,Page,Backup and Hard Drive Recovery Solutions,page,/backup-and-hard-drive-recovery/,3,pending,
-/design-and-development/,Page,Design And Development,page,/design-and-development/,3,pending,
-/design-websites-and-development-2/,Page,Design and Development,redirect,/design-and-development/,3,pending,
-/virus-removal/,Page,Virus removal,page,/virus-removal/,3,pending,
+/cloud-solutions-in-sydney/,Page,Cloud Solutions,page,/cloud-solutions-in-sydney/,3,done,
+/backup-and-hard-drive-recovery/,Page,Backup and Hard Drive Recovery Solutions,page,/backup-and-hard-drive-recovery/,3,done,
+/design-and-development/,Page,Design And Development,page,/design-and-development/,3,done,
+/design-websites-and-development-2/,Page,Design and Development,redirect,/design-and-development/,3,done,
+/virus-removal/,Page,Virus removal,page,/virus-removal/,3,done,
 /the-hawkesbury-old/,Page,Hawkesbury,redirect,/the-hawkesbury/,2,done,Same text as The Hawkesbury
 /computer-repair-in-richmond/,Page,Computer Repair in Richmond,page,/computer-repair-in-richmond/,2,done,
 /the-hawkesbury/,Page,The Hawkesbury,page,/the-hawkesbury/,2,done,
@@ -313,12 +313,12 @@ old_url,type,title,action,new_url,batch,status,note
 /?p=5761,Short link,Why Won’t Office Open?,redirect,/news-reviews/why-wont-office-open/,6,pending,
 /?p=9,Short link,Contact Us,redirect,/contact/,1,done,
 /?p=36,Short link,Home Users,redirect,/computers-repairs-for-home-users/,2,done,
-/?p=38,Short link,PC And Mac Repairs,redirect,/pc-and-mac-repairs-in-sydney/,3,pending,
+/?p=38,Short link,PC And Mac Repairs,redirect,/pc-and-mac-repairs-in-sydney/,3,done,
 /?p=40,Short link,Services And Rates,redirect,/services-rates/,1,done,
 /?p=381,Short link,News and Updates,redirect,/news-reviews/,2,done,
 /?p=523,Short link,Privacy Policy,redirect,/privacy-policy/,2,done,
 /?p=525,Short link,Terms and Conditions,redirect,/terms-and-conditions/,2,done,
-/?p=526,Short link,Smartphones & Tablets,redirect,/smartphones-tablets/,3,pending,
+/?p=526,Short link,Smartphones & Tablets,redirect,/smartphones-tablets/,3,done,
 /?p=5810,Short link,"Why Is My Laptop Overheating? Causes, Warning Signs and How to Fix It",redirect,/news-reviews/why-is-my-laptop-overheating-causes-warning-signs-and-how-to-fix-it/,6,pending,
 /?p=5958,Short link,Is Summer Heat Damaging Your Computer? Here are Few Common Issues,redirect,/news-reviews/is-summer-heat-damaging-your-computer-here-are-few-common-issues/,6,pending,
 /?p=5978,Short link,A rough month for Australian business IT: five checks to run this week,redirect,/news-reviews/a-rough-month-for-australian-business-it-five-checks-to-run-this-week/,6,pending,
@@ -326,11 +326,11 @@ old_url,type,title,action,new_url,batch,status,note
 /?p=6046,Short link,Christmas Photos: Don't Lose Them,redirect,/news-reviews/christmas-photos-dont-lose-them/,6,pending,
 /?p=6072,Short link,Is Your Child Safe Online? A Parent&#39;s Guide to Parental Controls in 2027,redirect,/news-reviews/is-your-child-safe-online-a-parents-guide-to-parental-controls-in-2027/,6,pending,
 /?p=6096,Short link,Parents' Guide to Messenger Kids,redirect,/news-reviews/parents-guide-to-messenger-kids/,1,done,
-/?p=527,Short link,Cloud Solutions,redirect,/cloud-solutions-in-sydney/,3,pending,
-/?p=529,Short link,Backup and Hard Drive Recovery Solutions,redirect,/backup-and-hard-drive-recovery/,3,pending,
-/?p=593,Short link,Design And Development,redirect,/design-and-development/,3,pending,
-/?p=720,Short link,Design and Development,redirect,/design-and-development/,3,pending,
-/?p=804,Short link,Virus removal,redirect,/virus-removal/,3,pending,
+/?p=527,Short link,Cloud Solutions,redirect,/cloud-solutions-in-sydney/,3,done,
+/?p=529,Short link,Backup and Hard Drive Recovery Solutions,redirect,/backup-and-hard-drive-recovery/,3,done,
+/?p=593,Short link,Design And Development,redirect,/design-and-development/,3,done,
+/?p=720,Short link,Design and Development,redirect,/design-and-development/,3,done,
+/?p=804,Short link,Virus removal,redirect,/virus-removal/,3,done,
 /?p=873,Short link,Hawkesbury,redirect,/the-hawkesbury/,2,done,
 /?p=1112,Short link,Computer Repair in Richmond,redirect,/computer-repair-in-richmond/,2,done,
 /?p=2620,Short link,The Hawkesbury,redirect,/the-hawkesbury/,2,done,
@@ -360,11 +360,11 @@ old_url,type,title,action,new_url,batch,status,note
 /sydney-shop/,Old address,,redirect,/computer-repair-in-richmond/,2,done,Footer link labelled Computer Repairs Richmond
 /home-users/,Old address,,redirect,/computers-repairs-for-home-users/,2,done,Footer link
 /business/,Old address,,redirect,/computer-repairs-for-business/,2,done,Footer link
-/pc-mac-repairs/,Old address,,redirect,/pc-and-mac-repairs-in-sydney/,3,pending,Footer link
+/pc-mac-repairs/,Old address,,redirect,/pc-and-mac-repairs-in-sydney/,3,done,Footer link
 /news-and-reviews/,Old address,,redirect,/news-reviews/,2,done,Footer link
 /computers-repairs-for-business/,Old address,,redirect,/computer-repairs-for-business/,2,done,Linked from the home page
 /penrith/,Old address,,redirect,/computer-repair-in-penrith/,1,done,Linked from an article
-/repair/,Old address,,redirect,/pc-and-mac-repairs-in-sydney/,3,pending,Post type listing
+/repair/,Old address,,redirect,/pc-and-mac-repairs-in-sydney/,3,done,Post type listing
 /accordian/,Old address,,redirect,/services-rates/,1,done,Post type listing
 /category/services/,Old address,,redirect,/services-rates/,1,done,In the sitemap
 /category/uncategorized/,Old address,,redirect,/,1,done,
