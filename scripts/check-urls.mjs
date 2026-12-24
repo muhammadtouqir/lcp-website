@@ -46,6 +46,10 @@ for (const row of rows.filter((r) => r.status === 'done')) {
 await expectRedirect('http', '/contact/', `${origin}/contact/`, { 'X-Forwarded-Proto': 'http' });
 await expectRedirect('www', '/contact/', `${origin}/contact/`, { Host: `www.${host}` });
 await expectRedirect('http, www and an old address', '/penrith/', `${origin}/computer-repair-in-penrith/`, { Host: `www.${host}`, 'X-Forwarded-Proto': 'http' });
+for (const [image, type] of [['logo.png', 'image/png'], ['logo2.gif', 'image/gif']]) {
+  const res = await get(`/wp-content/uploads/2019/07/${image}`);
+  if (res.status !== 200 || res.headers['content-type'] !== type) problems.push(`${image}: expected 200 and ${type}, got ${res.status} ${res.headers['content-type'] ?? ''}`);
+}
 const missing = await get('/no-such-page/');
 if (missing.status !== 404) problems.push(`/no-such-page/: expected 404, got ${missing.status}`);
 if ((await get('/')).headers['x-robots-tag']) problems.push('the live build must not send X-Robots-Tag');
