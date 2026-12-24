@@ -95,7 +95,7 @@ figcaption { font-size: .875rem; }
 .cols-3 { grid-template-columns: repeat(3, 1fr); }
 .cols-4 { grid-template-columns: repeat(4, 1fr); }
 .cols-5 { grid-template-columns: repeat(5, 1fr); }
-.cols > div > figure:only-child { height: 100%; display: grid; place-items: center; }
+.cols > figure, .cols > div > figure:only-child { height: 100%; display: grid; place-items: center; }
 .page figure img { display: block; margin-inline: auto; border-radius: 6px; }
 .wide img { width: 100%; }
 .float-right { float: right; margin: .3rem 0 1rem 1.5rem; }

@@ -34,6 +34,7 @@ Static site for https://littlecomputerpeople.com.au, built with Eleventy from th
 - Services & Rates sections are `<details>`, and the anchors `#acc1` to `#acc6` must keep working.
 - WCAG 2.2 AA, and Lighthouse 95 or more in every category.
 - Images: only those in use, in `src/images/`, with a clear file name and alt text. The build resizes them and converts them to WebP.
+- Brand repair pages are in `src/brands/`. They share one layout and problem list, `src/_includes/brand.njk`.
 - Both forms post to `src/server/contact-form.njk`, which becomes `/contact-form.php`. The two forms and the handler must agree on field names and on the 11 Issue options.
 
 ## Adding a News & Reviews article
