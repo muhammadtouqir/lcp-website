@@ -21,6 +21,10 @@ function tagMismatch(html) {
   return open.length ? `<${open.pop()}> is never closed` : '';
 }
 
+// Pages that search engines must not list, on the live site too. The suburbs were already hidden on the old site.
+const suburbs = JSON.parse(readFileSync('src/_data/suburbs.json', 'utf8'));
+const hidden = new Set(['404.html', 'thank-you/index.html', ...suburbs.filter((s) => s.noindex).map((s) => `${s.slug}/index.html`)]);
+
 const coverage = readCoverage();
 const pending = new Set(coverage.filter((r) => r.status === 'pending').map((r) => r.old_url));
 const problems = [];
@@ -44,7 +48,7 @@ for (const target of ['test', 'live']) {
   const pages = new Map(files.filter((f) => f.endsWith('.html')).map((f) => [f, readFileSync(join(dir, f), 'utf8')]));
   for (const [file, html] of pages) {
     const noindex = /<meta name="robots" content="noindex, nofollow">/.test(html);
-    const alwaysHidden = ['404.html', 'thank-you/index.html'].includes(file);
+    const alwaysHidden = hidden.has(file);
     if (noindex !== (target === 'test' || alwaysHidden)) report(file, 'wrong robots meta tag');
     if (LEFTOVERS.test(html)) report(file, `leftover: ${html.match(LEFTOVERS)[0]}`);
     if (!/<title>[^<]+<\/title>/.test(html) || !/<meta name="description" content="[^"]+">/.test(html)) report(file, 'missing title or description');

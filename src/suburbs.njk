@@ -1,0 +1,20 @@
+---js
+{
+  layout: "page.njk",
+  pagination: { data: "suburbs", size: 1, alias: "suburb", addAllPagesToCollections: true },
+  permalink: (data) => `/${data.suburb.slug}/`,
+  eleventyComputed: {
+    title: (data) => data.suburb.title,
+    description: (data) => data.suburb.description,
+    updated: (data) => new Date(data.suburb.updated),
+    noindex: (data) => data.suburb.noindex,
+  },
+}
+---
+{% if suburb.ownPage %}
+{% include "suburbs/" + suburb.slug + ".njk" %}
+{% else %}
+<h1>Computer Repair Services in {{ suburb.name }}</h1>
+<p>{{ suburb.region }} is our home base; our full product range is available to residents of {{ suburb.name }} or in relatively easy driving distance if you are looking to come in. Our administration and shopfront are in Richmond NSW {{ site.branches.richmond.postcode }}.</p>
+{% include "suburbs/services.njk" %}
+{% endif %}

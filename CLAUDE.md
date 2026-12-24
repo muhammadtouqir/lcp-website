@@ -35,6 +35,7 @@ Static site for https://littlecomputerpeople.com.au, built with Eleventy from th
 - WCAG 2.2 AA, and Lighthouse 95 or more in every category.
 - Images: only those in use, in `src/images/`, with a clear file name and alt text. The build resizes them and converts them to WebP. The header animation, `src/images/logo2.gif`, is the exception: keep it an animated GIF at `/wp-content/uploads/2019/07/logo2.gif`.
 - Brand repair pages are in `src/brands/`. They share one layout and problem list, `src/_includes/brand.njk`.
+- Suburb pages all come from `src/suburbs.njk` and `src/_data/suburbs.json`. `noindex` there keeps a page out of Google, the sitemap and llms.txt; the owner chose to keep the 54 pages hidden that were hidden on the old site. Seven suburbs have their own text in `src/_includes/suburbs/` (`ownPage`).
 - Both forms post to `src/server/contact-form.njk`, which becomes `/contact-form.php`. The two forms and the handler must agree on field names and on the 11 Issue options.
 
 ## Adding a News & Reviews article
