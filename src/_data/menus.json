@@ -1,0 +1,37 @@
+{
+  "main": [
+    { "label": "Home", "url": "/" },
+    { "label": "Richmond", "url": "/computer-repair-in-richmond/" },
+    { "label": "Windsor", "url": "/computer-repair-in-windsor/" },
+    { "label": "Penrith", "url": "/computer-repair-in-penrith/" },
+    { "label": "Business", "url": "/computer-repairs-for-business/" },
+    { "label": "Home Users", "url": "/computers-repairs-for-home-users/" },
+    { "label": "PC & Mac Repairs", "url": "/pc-and-mac-repairs-in-sydney/" },
+    { "label": "Services & Rates", "url": "/services-rates/" },
+    { "label": "News & Reviews", "url": "/news-reviews/" },
+    { "label": "Positions Vacant", "url": "/positions-vacant/" },
+    { "label": "Contact Us", "url": "/contact/" }
+  ],
+  "footer": [
+    { "label": "Home", "url": "/" },
+    { "label": "Computer Repairs Richmond", "url": "/computer-repair-in-richmond/" },
+    { "label": "Computer Repairs Windsor", "url": "/computer-repair-in-windsor/" },
+    { "label": "Computer Repairs Penrith", "url": "/computer-repair-in-penrith/" },
+    { "label": "Home Users", "url": "/computers-repairs-for-home-users/" },
+    { "label": "Laptop, PC & Mac", "url": "/pc-and-mac-repairs-in-sydney/" },
+    { "label": "Repair Services & Rates", "url": "/services-rates/" },
+    { "label": "Small Business IT Support Services", "url": "/computer-repairs-for-business/" },
+    { "label": "Backup and Hard Drive Recovery Solutions", "url": "/backup-and-hard-drive-recovery/" },
+    { "label": "Server Support", "url": "/business/server-support-in-sydney/" },
+    { "label": "Antivirus & Security", "url": "/business/antivirus-service/" },
+    { "label": "Cloud Solutions", "url": "/business/our-cloud-solutions/" },
+    { "label": "Onsite & Remote Support", "url": "/business/our-onsite-and-remote-support/" },
+    { "label": "Email Solutions", "url": "/business/email-solutions/" },
+    { "label": "Web Design", "url": "/web-design/" },
+    { "label": "Smartphones & Tablets", "url": "/smartphones-tablets/" },
+    { "label": "News & Reviews", "url": "/news-reviews/" },
+    { "label": "Contact Us", "url": "/contact/" },
+    { "label": "Privacy Policy", "url": "/privacy-policy/" },
+    { "label": "Terms and Conditions", "url": "/terms-and-conditions/" }
+  ]
+}

@@ -1,0 +1,1 @@
+{"layout": "business.njk", "permalink": "/business/{{ page.fileSlug }}/"}

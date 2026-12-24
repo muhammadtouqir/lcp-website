@@ -1,0 +1,15 @@
+---
+layout: base.njk
+---
+<div class="banner">
+<img src="/images/{{ banner }}" alt="" loading="eager" fetchpriority="high" sizes="(max-width: 900px) 100vw, 50vw">
+<div>
+<p>We’ll solve your IT problems</p>
+<p><a class="btn" href="#enquiry">Send Your Details</a></p>
+<p>Just call! <a href="{{ site.phoneHref }}">{{ site.phone }}</a></p>
+</div>
+</div>
+<div class="wrap page">
+<h1>{{ heading }}</h1>
+{{ content | safe }}
+</div>

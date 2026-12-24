@@ -1,0 +1,14 @@
+---
+layout: "page.njk"
+title: "Contact Us | Sydney Computer Repairs | Little Computer People"
+description: "Call 1300 885 218 and let’s talk about how we can help you with all your computer service and repair needs anywhere in Sydney or Richmond."
+date: 2018-04-17
+updated: 2026-11-24
+branches: ["richmond", "penrith"]
+---
+<h1>Contact Us</h1>
+<p>Got computer problems or just need advice? Give us a call on <strong><a href="{{ site.phoneHref }}">{{ site.phone }}</a></strong> and let’s talk about how we can help you with all your computer service and repair needs anywhere in the Hawkesbury, Sydney or Penrith areas. We’re open <strong>{{ site.hours.text }}</strong> {{ site.hours.days }}. You can also use the <a href="#enquiry">contact form below</a>.</p>
+{% for key, branch in site.branches %}
+<h2><a href="{{ branch.page }}">{{ branch.suburb }} Shop</a></h2>
+<address>{{ branch.street }}<br>{{ branch.suburb }} NSW {{ branch.postcode }}</address>
+{% endfor %}

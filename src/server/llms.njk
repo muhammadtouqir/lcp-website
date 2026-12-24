@@ -1,0 +1,22 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# {{ site.name }}
+
+> {{ site.description }}
+
+Phone {{ site.phone }}. Open {{ site.hours.text }}, {{ site.hours.days }}.
+{% for key, b in site.branches %}
+- {{ b.suburb }} shop: {{ b.street }}, {{ b.suburb }} NSW {{ b.postcode }}
+{%- endfor %}
+
+## Pages
+{% for p in collections.listed %}{% if not p.data.article %}
+- [{{ p.data.title | safe }}]({{ site.origin }}{{ p.url }}): {{ p.data.description | safe }}
+{%- endif %}{% endfor %}
+
+## News & Reviews
+{% for p in collections.articles | reverse %}
+- [{{ p.data.title | safe }}]({{ site.origin }}{{ p.url }}): {{ p.data.excerpt | safe }}
+{%- endfor %}

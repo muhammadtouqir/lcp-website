@@ -1,0 +1,47 @@
+---
+permalink: /sw.js
+eleventyExcludeFromCollections: true
+---
+// Service worker for the signature app only (/lcp-signature-app.html).
+//
+// The WordPress site's version saved every page it saw and showed the saved copy first, so people who had
+// used the app would keep seeing the old site. This one deletes that saved copy and leaves the website alone.
+const CACHE = 'lcp-sign-v3';
+const ASSETS = [
+  '/lcp-signature-app.html',
+  'https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js',
+  'https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js',
+];
+const wanted = ASSETS.map((url) => new URL(url, location.origin).href);
+
+self.addEventListener('install', (event) => {
+  self.skipWaiting();
+  event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(ASSETS)).catch(() => {}));
+});
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil((async () => {
+    for (const key of await caches.keys()) if (key !== CACHE) await caches.delete(key);
+    await self.clients.claim();
+  })());
+});
+
+// The app: newest copy when online, saved copy when offline. Everything else goes to the network untouched.
+self.addEventListener('fetch', (event) => {
+  if (event.request.method !== 'GET' || !wanted.includes(event.request.url.split(/[?#]/)[0])) return;
+  event.respondWith((async () => {
+    try {
+      const response = await fetch(event.request);
+      if (response.ok) (await caches.open(CACHE)).put(event.request, response.clone());
+      return response;
+    } catch (error) {
+      const saved = await caches.match(event.request, { ignoreSearch: true });
+      if (saved) return saved;
+      throw error;
+    }
+  })());
+});
+
+self.addEventListener('message', (event) => {
+  if (event.data?.type === 'SKIP_WAITING') self.skipWaiting();
+});

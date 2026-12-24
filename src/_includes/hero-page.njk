@@ -1,0 +1,17 @@
+---
+layout: base.njk
+---
+<header class="hero">
+<h1>{{ heroTitle | safe }}</h1>
+{% if heroText %}<p>{{ heroText | safe }}</p>{% endif %}
+{% if heroForm %}
+<div class="hero-quote">
+<img src="/images/team.png" alt="" loading="eager" fetchpriority="high" sizes="250px">
+{% include "quote-form.njk" %}
+</div>
+{% endif %}
+</header>
+<div class="wrap page">
+{{ content | safe }}
+{% if sidePanel %}{% include "aside.njk" %}{% endif %}
+</div>

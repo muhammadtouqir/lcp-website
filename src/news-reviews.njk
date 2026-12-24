@@ -1,0 +1,29 @@
+---
+layout: page.njk
+description: "This is where all our News and Reviews technical articles live. If you wish to submit an article please contact us and have a chat."
+date: 2018-04-27
+pagination:
+  data: collections.articles
+  size: 10
+  reverse: true
+  addAllPagesToCollections: true
+permalink: "/news-reviews/{% if pagination.pageNumber %}page/{{ pagination.pageNumber + 1 }}/{% endif %}"
+eleventyComputed:
+  title: "News and Reviews{% if pagination.pageNumber %}, page {{ pagination.pageNumber + 1 }}{% endif %} - Little Computer People"
+---
+{% from "article-card.njk" import articleCard %}
+<div class="news">
+<h1>News and Updates{% if pagination.pageNumber %}, page {{ pagination.pageNumber + 1 }}{% endif %}</h1>
+<div class="cards">
+{% for item in pagination.items %}{{ articleCard(item, 2) }}{% endfor %}
+</div>
+{% if pagination.pages.length > 1 %}
+<nav class="pages" aria-label="Pages of articles">
+<ul>
+{%- for href in pagination.hrefs %}
+<li><a href="{{ href }}"{% if href == page.url %} aria-current="page"{% endif %} aria-label="Page {{ loop.index }}">{{ loop.index }}</a></li>
+{%- endfor %}
+</ul>
+</nav>
+{% endif %}
+</div>

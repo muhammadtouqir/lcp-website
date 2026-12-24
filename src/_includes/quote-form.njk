@@ -1,0 +1,22 @@
+<form class="form quote-form" method="post" action="/contact-form.php">
+<input type="hidden" name="form" value="quote">
+<p class="trap" aria-hidden="true"><label for="quote-website">Leave this empty</label><input id="quote-website" name="website" tabindex="-1" autocomplete="off"></p>
+<p><label for="quote-name">Name</label><input id="quote-name" name="name" autocomplete="name" maxlength="100" required></p>
+<p><label for="quote-email">Email</label><input id="quote-email" name="email" type="email" autocomplete="email" maxlength="200" required></p>
+<p><label for="quote-phone">Phone</label><input id="quote-phone" name="phone" type="tel" autocomplete="tel" pattern="[0-9()#&amp;+*\-=.\s]+" title="Only numbers and phone characters (#, -, *, etc) are accepted." maxlength="40" required></p>
+<p><label for="quote-issue">Issue</label><select id="quote-issue" name="issue" required>
+<option value="">Choose one</option>
+<option>Hacked</option>
+<option>Printing</option>
+<option>Network Issues</option>
+<option>Won’t turn on</option>
+<option>Won’t boot</option>
+<option>Quote</option>
+<option>No Idea</option>
+<option>Slow</option>
+<option>Virus</option>
+<option>Internet</option>
+<option>Other</option>
+</select></p>
+<p><button class="btn" type="submit">Request a Quote</button></p>
+</form>

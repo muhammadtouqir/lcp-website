@@ -1,0 +1,29 @@
+---
+layout: page.njk
+---
+<h1>{{ heading }}</h1>
+{{ content | safe }}
+<div class="cols cols-2">
+<ul>
+{%- for problem in problems %}
+<li>{{ problem }}</li>
+{%- else %}
+<li>Laptop repair</li>
+<li>Laptop running slowly</li>
+<li>{{ fanName or brand }} fan error</li>
+<li>Laptop screen replacement</li>
+<li>Virus removal</li>
+<li>Laptop broken keyboard</li>
+<li>Laptop battery</li>
+<li>Laptop not charging</li>
+<li>Blue screen</li>
+<li>Laptop overheating</li>
+<li>Laptop not turning on</li>
+<li>Windows not starting</li>
+<li>Computer suddenly turning off</li>
+<li>Laptop trackpad not working</li>
+{%- endfor %}
+</ul>
+<figure><img src="/images/{{ logo }}" alt="{{ brand }} logo" sizes="300px"></figure>
+</div>
+<p>Does one of these issues sound like a problem you are facing with your own {{ device or (brand + " laptop or computer") }}? If so <a href="/contact/">contact us</a> below and we can help!</p>

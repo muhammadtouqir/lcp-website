@@ -1,0 +1,61 @@
+---
+layout: "hero-page.njk"
+title: "Computer Repair in Richmond - Little Computer People"
+description: "Computer Repair in Richmond. Need your computer or laptop fixed near Richmond? We provide expert onsite service for your PC, Mac or network."
+date: 2021-08-23
+updated: 2026-03-09
+heroTitle: "Computer Repairs Richmond"
+eleventyComputed:
+  heroText: "{{ site.branches.richmond.street }}, Richmond NSW {{ site.branches.richmond.postcode }}<br>On the car park side of the arcade with the fish &amp; chip shop."
+branches: ["richmond"]
+sidePanel: true
+---
+<figure><img src="/images/richmond-shop.jpg" alt="The Little Computer People shopfront in Richmond" loading="eager" fetchpriority="high" sizes="(max-width: 700px) 100vw, 1024px"></figure>
+<h2>We Can Help!</h2>
+<p>If your <a href="/pc-troubleshooting/">troubleshooting</a> hasn’t solved your computer issues, <strong>our experienced technicians are on hand to help you</strong>, situated here in Richmond.</p>
+<p>We can repair, install, service, and upgrade your <strong>Windows</strong> or <strong>Mac</strong> laptop or desktop computer or smartphone, tablet, or any other electronic device:</p>
+<ul>
+<li><strong>In our local shop</strong> – we’re <a href="/contact/">open {{ site.hours.text }}, {{ site.hours.days }}</a>, or</li>
+<li><strong>Onsite at your home or business</strong> – call us on <strong><a href="{{ site.phoneHref }}">{{ site.phone }}</a></strong>, or</li>
+<li><strong>Remotely</strong> (for software-related issues).</li>
+</ul>
+<p><a href="/the-hawkesbury/">Richmond and Hawkesbury district</a> locals trust the <strong>Little Computer People</strong> because we’ve been servicing this district since 2006.</p>
+<h2>Rates and Fees</h2>
+<p>You’ll pay just <strong>{{ site.prices.inStoreHour }}</strong> per hour (including GST) for labour when you bring your computer or device to our shop for repair.</p>
+<p>Or, <a href="/computers-repairs-for-home-users/">if you’d like us to visit your business premises or home</a>, you’ll only pay <strong>{{ site.prices.onsiteHomeHour }}</strong> per hour (all rates are including GST) for home and <strong>{{ site.prices.onsiteBusinessHour }}</strong> an hour for business. <strong>There’s no extra call-out fee unless you’re a bit of a drive.</strong> We are able to advise whether there is a call out fee when you call to book. If the call out fee is applicable it is {{ site.prices.callOut }}. You’ll be charged for a minimum of one hour, then in 15-minute increments.</p>
+<p>You’ll pay less if we can sort your software issues remotely – that means one of our technicians will ask your permission to log into your computer from our office. You’ll pay <strong>{{ site.prices.remoteHalfHour }}</strong> for each 30-minute block.</p>
+<p><a href="/services-rates/">Find out more about our rates here.</a></p>
+<h2>Where To Find Us</h2>
+<iframe class="map" src="https://www.google.com/maps?q={{ (site.name + ", " + site.branches.richmond.street + ", Richmond NSW " + site.branches.richmond.postcode) | urlencode }}&amp;output=embed" title="Map of the Richmond shop" loading="lazy"></iframe>
+<h2>What Our Customers Say</h2>
+<div class="quotes">
+<figure class="quote"><blockquote>
+<p>Good service and honest advice, took a look at my device and worked through beneficial and practical options.</p>
+</blockquote>
+<figcaption>Ava</figcaption></figure>
+<figure class="quote"><blockquote>
+<p>Great customer service, super friendly and helpful.</p>
+</blockquote>
+<figcaption>Charlene Bezzina</figcaption></figure>
+<figure class="quote"><blockquote>
+<p>Lovely blokes, very knowledgeable. Work completed well and promptly.</p>
+</blockquote>
+<figcaption>Libby Hyett</figcaption></figure>
+<figure class="quote"><blockquote>
+<p>Amazing customer service, was able to check in with the progress every day. The PC had great build quality and was put together really quickly. Would absolutely recommend if you’re trying to get a custom PC built! (Repost bcs accidentally posted on an alt)</p>
+</blockquote>
+<figcaption>Silvia</figcaption></figure>
+<figure class="quote"><blockquote>
+<p>These guys solved my problem in nearly the same time it took me to tell them about it.<br> I got them to fix my tv and projector issues so they didnt have a wasted trip</p>
+</blockquote>
+<figcaption>Graham Marles</figcaption></figure>
+<figure class="quote"><blockquote>
+<p>Huge thanks to Michael for sorting out our Starlink setup ..he made efficient use of his time here and was very patient with us and our lack of tech knowledge...Highly recommend Michael and Little Computer People</p>
+</blockquote>
+<figcaption>Cris Ryle</figcaption></figure>
+</div>
+<p><a href="https://search.google.com/local/reviews?placeid=ChIJVZLyAkV9DWsRzSo-hjYx0qI" rel="noopener">Read all our Google reviews</a></p>
+{% include "more-services.njk" %}
+<p>Ring us <strong><a href="{{ site.phoneHref }}">{{ site.phone }}</a></strong> to discuss your computing issues.<br>Our Richmond headquarters are <a href="/contact/">open {{ site.hours.text }} {{ site.hours.days }}</a></p>
+<p>The Little Computer People offers <a href="/computers-repairs-for-home-users/">home</a>, <a href="/computer-repairs-for-business/">business</a> and <a href="{{ site.remoteSupport }}">remote computer support</a> to <strong>Richmond</strong> and <strong>the Hawkesbury district.</strong> Check All Suburbs Serviced in <a href="/the-hawkesbury/">the Hawkesbury.</a></p>
+<p class="lead">Your computer problems solved – <a href="#enquiry">let us know what you need!</a></p>

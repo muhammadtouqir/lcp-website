@@ -1,0 +1,49 @@
+name: Build
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm run check
+
+      - name: Serve lcp-live with Apache
+        run: |
+          docker run --detach --name apache --publish 8080:80 --volume "$PWD/_site/live:/var/www/html:ro" php:8.2-apache \
+            sh -c 'a2enmod rewrite headers && exec apache2-foreground'
+          curl --silent --output /dev/null --retry 20 --retry-connrefused --retry-all-errors --retry-delay 1 http://localhost:8080/robots.txt
+      - name: Check every old address
+        run: node scripts/check-urls.mjs http://localhost:8080
+      - name: Check the form handler's PHP
+        run: docker exec apache php -l /var/www/html/contact-form.php
+      - name: Apache log
+        if: failure()
+        run: docker logs apache
+
+      # .htaccess is a hidden file, so it is left out unless asked for.
+      - uses: actions/upload-artifact@v7
+        with:
+          name: lcp-test
+          path: _site/test/
+          include-hidden-files: true
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v7
+        with:
+          name: lcp-live
+          path: _site/live/
+          include-hidden-files: true
+          if-no-files-found: error

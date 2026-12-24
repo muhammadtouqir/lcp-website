@@ -1,0 +1,24 @@
+{% from "article-card.njk" import articleCard %}
+<aside class="aside" aria-label="Contact and latest news">
+<div class="call-card">
+{% icon "phone" %}
+<p class="call-title">We’ll solve your IT problems. Just call!</p>
+<p><a href="{{ site.phoneHref }}">{{ site.phone }}</a></p>
+</div>
+<section class="why">
+<h2>Why choose us</h2>
+<ul class="checks">
+<li>Home and Business Services</li>
+<li>Friendly Services</li>
+<li>Mac &amp; PC Repairers</li>
+<li>Covering all Suburbs of Sydney &amp; Richmond</li>
+</ul>
+</section>
+{% if not sidePanel %}
+<section class="latest">
+<h2>Our Latest Article</h2>
+{{ articleCard(collections.articles | last, 3) }}
+</section>
+{% endif %}
+<p class="facebook"><a href="{{ site.facebook }}">{% icon "facebook" %}Like us on Facebook</a></p>
+</aside>

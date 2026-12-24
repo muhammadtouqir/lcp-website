@@ -1,0 +1,31 @@
+---
+layout: "page.njk"
+title: "The Hawkesbury - Little Computer People"
+description: "little computer people is an Australian Hawkesbury based company offering IT solutions, repairs, networking, cloud, and security for clients."
+date: 2021-09-25
+updated: 2026-11-30
+---
+<h1>We provide Computer Repair Services in the Hawkesbury.</h1>
+<p>The Hawkesbury is our home base; our full product range is available to residents of the Hawkesbury or in relatively easy driving distance if you are looking to come in.</p>
+<p>Our administration and shopfront are in Richmond NSW 2753.</p>
+<h2>Services Available</h2>
+<ul>
+<li>Onsite Computer Support</li>
+<li>Remote Computer Support</li>
+<li>Computer Repair Centre (Richmond)</li>
+<li>Web Design</li>
+<li>Software Design</li>
+<li>IT Hardware Provision</li>
+<li>IT Network setup and support</li>
+<li>Apple &amp; PC</li>
+<li>Cloud Services and Support</li>
+<li>Data Recovery</li>
+<li>Server Support and Setup</li>
+<li>Home &amp; Business Computer Support</li>
+</ul>
+<h2>We service the following suburbs</h2>
+<ul class="columns">
+{%- for suburb in suburbs %}{% if suburb.region == "The Hawkesbury" %}
+<li><a href="/{{ suburb.slug }}/">{{ suburb.name }}</a></li>
+{%- endif %}{% endfor %}
+</ul>

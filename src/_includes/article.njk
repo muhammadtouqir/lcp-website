@@ -1,0 +1,19 @@
+---
+layout: base.njk
+---
+<article class="wrap page article">
+<h1>{{ title }}</h1>
+<p class="byline">{% if author %}By {{ author }}, {% endif %}<time datetime="{{ page.date | isoDate }}">{{ page.date | longDate }}</time></p>
+{% if image %}
+<figure><img src="/images/{{ image }}" alt="{{ imageAlt }}" loading="eager" fetchpriority="high" sizes="(max-width: 900px) 100vw, 860px"></figure>
+{% endif %}
+{{ content | safe }}
+</article>
+{% set older = collections.articles | getPreviousCollectionItem(page) %}
+{% set newer = collections.articles | getNextCollectionItem(page) %}
+{% if older or newer %}
+<nav class="wrap pager" aria-label="More articles">
+{% if older %}<a rel="prev" href="{{ older.url }}"><span>Previous article</span>{{ older.data.title }}</a>{% endif %}
+{% if newer %}<a rel="next" href="{{ newer.url }}"><span>Next article</span>{{ newer.data.title }}</a>{% endif %}
+</nav>
+{% endif %}
