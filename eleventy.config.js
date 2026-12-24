@@ -11,6 +11,8 @@ export default function (config) {
   config.addPassthroughCopy({ 'src/assets': 'assets' });
   // The signature app that stays on the server uses this logo at its old address.
   config.addPassthroughCopy({ 'src/images/logo.png': 'wp-content/uploads/2019/07/logo.png' });
+  // The header animation, at its old address. It stays an animated GIF, so it is not converted to WebP.
+  config.addPassthroughCopy({ 'src/images/logo2.gif': 'wp-content/uploads/2019/07/logo2.gif' });
 
   // Every <img> becomes a resized WebP with width, height and srcset.
   config.addPlugin(eleventyImageTransformPlugin, {
