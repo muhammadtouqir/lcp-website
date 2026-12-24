@@ -40,6 +40,7 @@ figcaption { font-size: .875rem; }
 .icon { width: 1em; height: 1em; fill: currentColor; vertical-align: -.125em; }
 .wrap { width: min(1140px, 100% - 2.5rem); margin-inline: auto; }
 .skip { position: absolute; left: -999px; background: #fff; padding: .75em 1em; z-index: 10; }
+.hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .skip:focus { left: 0; }
 
 .btn { display: inline-block; border: 2px solid var(--accent); border-radius: 4px; background: var(--accent); color: #10243a; font: 700 .95rem/1.2 "Open Sans", Arial, sans-serif; padding: .85em 1.4em; text-decoration: none; cursor: pointer; }
@@ -108,6 +109,9 @@ figcaption { font-size: .875rem; }
 .checks li { padding-left: 1.7em; position: relative; }
 .checks li::before { content: ""; position: absolute; left: 0; top: .45em; width: .9em; height: .9em; background: var(--link); -webkit-mask: url("check.svg") center / contain no-repeat; mask: url("check.svg") center / contain no-repeat; }
 .columns { columns: 12rem; }
+.icon-list { list-style: none; padding: 0; }
+.icon-list li { display: flex; align-items: center; gap: .9em; }
+.icon-list img { flex: none; width: 18px; }
 .logos { list-style: none; padding: 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1.5rem 2.25rem; margin: 2rem 0; }
 .logos li { margin: 0; }
 .logos img { width: 120px; max-height: 70px; object-fit: contain; display: block; }
@@ -188,6 +192,12 @@ th { background: var(--pale); color: var(--primary); }
 .call-banner { display: flex; align-items: center; flex-wrap: wrap; gap: .3em 1.2em; background: var(--primary); color: #fff; border-radius: var(--radius); padding: 0 1.5rem; margin: 2.5rem 0; font: 700 1.5rem Roboto, Arial, sans-serif; }
 .call-banner img { width: 130px; display: block; }
 .call-banner a { color: #fff; text-decoration: none; }
+
+.pages ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+.pages li { margin: 0; }
+.pages a { display: grid; place-items: center; min-width: 2.75rem; min-height: 2.75rem; border: 1px solid var(--line); border-radius: 4px; font-weight: 700; text-decoration: none; }
+.pages a:hover { background: var(--pale); }
+.pages a[aria-current] { background: var(--primary); border-color: var(--primary); color: #fff; }
 
 /* Articles */
 .article { max-width: 860px; }

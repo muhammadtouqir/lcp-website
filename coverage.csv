@@ -133,12 +133,12 @@ old_url,type,title,action,new_url,batch,status,note
 /news-reviews/what-would-a-data-centre-look-like-in-the-hawkesbury-or-penrith-is-it-something-josephine-or-joe-average-would-want/,News & Reviews,What Would a Data Centre Look Like in the Hawkesbury or Penrith? Is It Something Josephine or Joe Average Would Want?,page,/news-reviews/what-would-a-data-centre-look-like-in-the-hawkesbury-or-penrith-is-it-something-josephine-or-joe-average-would-want/,6,pending,
 /news-reviews/why-wont-office-open/,News & Reviews,Why Won’t Office Open?,page,/news-reviews/why-wont-office-open/,6,pending,
 /contact/,Page,Contact Us,page,/contact/,1,done,
-/computers-repairs-for-home-users/,Page,Home Users,page,/computers-repairs-for-home-users/,2,pending,
+/computers-repairs-for-home-users/,Page,Home Users,page,/computers-repairs-for-home-users/,2,done,
 /pc-and-mac-repairs-in-sydney/,Page,PC And Mac Repairs,page,/pc-and-mac-repairs-in-sydney/,3,pending,
 /services-rates/,Page,Services And Rates,page,/services-rates/,1,done,
-/news-reviews/,Page,News and Updates,page,/news-reviews/,2,pending,
-/privacy-policy/,Page,Privacy Policy,page,/privacy-policy/,2,pending,
-/terms-and-conditions/,Page,Terms and Conditions,page,/terms-and-conditions/,2,pending,
+/news-reviews/,Page,News and Updates,page,/news-reviews/,2,done,
+/privacy-policy/,Page,Privacy Policy,page,/privacy-policy/,2,done,
+/terms-and-conditions/,Page,Terms and Conditions,page,/terms-and-conditions/,2,done,
 /smartphones-tablets/,Page,Smartphones & Tablets,page,/smartphones-tablets/,3,pending,
 /news-reviews/why-is-my-laptop-overheating-causes-warning-signs-and-how-to-fix-it/,News & Reviews,"Why Is My Laptop Overheating? Causes, Warning Signs and How to Fix It",page,/news-reviews/why-is-my-laptop-overheating-causes-warning-signs-and-how-to-fix-it/,6,pending,
 /news-reviews/is-summer-heat-damaging-your-computer-here-are-few-common-issues/,News & Reviews,Is Summer Heat Damaging Your Computer? Here are Few Common Issues,page,/news-reviews/is-summer-heat-damaging-your-computer-here-are-few-common-issues/,6,pending,
@@ -152,11 +152,11 @@ old_url,type,title,action,new_url,batch,status,note
 /design-and-development/,Page,Design And Development,page,/design-and-development/,3,pending,
 /design-websites-and-development-2/,Page,Design and Development,redirect,/design-and-development/,3,pending,
 /virus-removal/,Page,Virus removal,page,/virus-removal/,3,pending,
-/the-hawkesbury-old/,Page,Hawkesbury,redirect,/the-hawkesbury/,2,pending,Same text as The Hawkesbury
-/computer-repair-in-richmond/,Page,Computer Repair in Richmond,page,/computer-repair-in-richmond/,2,pending,
-/the-hawkesbury/,Page,The Hawkesbury,page,/the-hawkesbury/,2,pending,
+/the-hawkesbury-old/,Page,Hawkesbury,redirect,/the-hawkesbury/,2,done,Same text as The Hawkesbury
+/computer-repair-in-richmond/,Page,Computer Repair in Richmond,page,/computer-repair-in-richmond/,2,done,
+/the-hawkesbury/,Page,The Hawkesbury,page,/the-hawkesbury/,2,done,
 /computer-repair-in-penrith/,Page,Computer Repair in Penrith,page,/computer-repair-in-penrith/,1,done,
-/computer-repair-in-windsor/,Page,Computer Repair in Windsor,page,/computer-repair-in-windsor/,2,pending,
+/computer-repair-in-windsor/,Page,Computer Repair in Windsor,page,/computer-repair-in-windsor/,2,done,
 /dell-laptop-and-computer-repairs/,Page,Dell Laptop and Computer Repairs,page,/dell-laptop-and-computer-repairs/,4,pending,
 /hp-laptop-and-computer-repairs/,Page,HP Laptop and Computer Repairs,page,/hp-laptop-and-computer-repairs/,4,pending,
 /asus-laptop-and-computer-repairs/,Page,Asus Laptop and Computer Repairs,page,/asus-laptop-and-computer-repairs/,4,pending,
@@ -176,8 +176,8 @@ old_url,type,title,action,new_url,batch,status,note
 /web-design/,Post,Web Design,page,/web-design/,5,pending,
 /razer-laptop-and-computer-repairs/,Page,Razer Laptop and Computer Repairs,page,/razer-laptop-and-computer-repairs/,4,pending,
 /,Page,Home,page,/,1,done,
-/positions-vacant/,Page,Positions Vacant,page,/positions-vacant/,2,pending,
-/computer-repairs-for-business/,Page,BUSINESS,page,/computer-repairs-for-business/,2,pending,
+/positions-vacant/,Page,Positions Vacant,page,/positions-vacant/,2,done,
+/computer-repairs-for-business/,Page,BUSINESS,page,/computer-repairs-for-business/,2,done,
 /?p=363,Short link,Email & Website,redirect,/services-rates/#acc6,1,done,
 /?p=364,Short link,Networking,redirect,/services-rates/#acc5,1,done,
 /?p=365,Short link,Server support,redirect,/services-rates/#acc4,1,done,
@@ -312,12 +312,12 @@ old_url,type,title,action,new_url,batch,status,note
 /?p=5723,Short link,What Would a Data Centre Look Like in the Hawkesbury or Penrith? Is It Something Josephine or Joe Average Would Want?,redirect,/news-reviews/what-would-a-data-centre-look-like-in-the-hawkesbury-or-penrith-is-it-something-josephine-or-joe-average-would-want/,6,pending,
 /?p=5761,Short link,Why Won’t Office Open?,redirect,/news-reviews/why-wont-office-open/,6,pending,
 /?p=9,Short link,Contact Us,redirect,/contact/,1,done,
-/?p=36,Short link,Home Users,redirect,/computers-repairs-for-home-users/,2,pending,
+/?p=36,Short link,Home Users,redirect,/computers-repairs-for-home-users/,2,done,
 /?p=38,Short link,PC And Mac Repairs,redirect,/pc-and-mac-repairs-in-sydney/,3,pending,
 /?p=40,Short link,Services And Rates,redirect,/services-rates/,1,done,
-/?p=381,Short link,News and Updates,redirect,/news-reviews/,2,pending,
-/?p=523,Short link,Privacy Policy,redirect,/privacy-policy/,2,pending,
-/?p=525,Short link,Terms and Conditions,redirect,/terms-and-conditions/,2,pending,
+/?p=381,Short link,News and Updates,redirect,/news-reviews/,2,done,
+/?p=523,Short link,Privacy Policy,redirect,/privacy-policy/,2,done,
+/?p=525,Short link,Terms and Conditions,redirect,/terms-and-conditions/,2,done,
 /?p=526,Short link,Smartphones & Tablets,redirect,/smartphones-tablets/,3,pending,
 /?p=5810,Short link,"Why Is My Laptop Overheating? Causes, Warning Signs and How to Fix It",redirect,/news-reviews/why-is-my-laptop-overheating-causes-warning-signs-and-how-to-fix-it/,6,pending,
 /?p=5958,Short link,Is Summer Heat Damaging Your Computer? Here are Few Common Issues,redirect,/news-reviews/is-summer-heat-damaging-your-computer-here-are-few-common-issues/,6,pending,
@@ -331,11 +331,11 @@ old_url,type,title,action,new_url,batch,status,note
 /?p=593,Short link,Design And Development,redirect,/design-and-development/,3,pending,
 /?p=720,Short link,Design and Development,redirect,/design-and-development/,3,pending,
 /?p=804,Short link,Virus removal,redirect,/virus-removal/,3,pending,
-/?p=873,Short link,Hawkesbury,redirect,/the-hawkesbury/,2,pending,
-/?p=1112,Short link,Computer Repair in Richmond,redirect,/computer-repair-in-richmond/,2,pending,
-/?p=2620,Short link,The Hawkesbury,redirect,/the-hawkesbury/,2,pending,
+/?p=873,Short link,Hawkesbury,redirect,/the-hawkesbury/,2,done,
+/?p=1112,Short link,Computer Repair in Richmond,redirect,/computer-repair-in-richmond/,2,done,
+/?p=2620,Short link,The Hawkesbury,redirect,/the-hawkesbury/,2,done,
 /?p=3443,Short link,Computer Repair in Penrith,redirect,/computer-repair-in-penrith/,1,done,
-/?p=3866,Short link,Computer Repair in Windsor,redirect,/computer-repair-in-windsor/,2,pending,
+/?p=3866,Short link,Computer Repair in Windsor,redirect,/computer-repair-in-windsor/,2,done,
 /?p=3920,Short link,Dell Laptop and Computer Repairs,redirect,/dell-laptop-and-computer-repairs/,4,pending,
 /?p=3988,Short link,HP Laptop and Computer Repairs,redirect,/hp-laptop-and-computer-repairs/,4,pending,
 /?p=3998,Short link,Asus Laptop and Computer Repairs,redirect,/asus-laptop-and-computer-repairs/,4,pending,
@@ -355,23 +355,23 @@ old_url,type,title,action,new_url,batch,status,note
 /?p=849,Short link,Web Design,redirect,/web-design/,5,pending,
 /?p=4094,Short link,Razer Laptop and Computer Repairs,redirect,/razer-laptop-and-computer-repairs/,4,pending,
 /?p=4214,Short link,Home,redirect,/,1,done,
-/?p=4341,Short link,Positions Vacant,redirect,/positions-vacant/,2,pending,
-/?p=4799,Short link,BUSINESS,redirect,/computer-repairs-for-business/,2,pending,
-/sydney-shop/,Old address,,redirect,/computer-repair-in-richmond/,2,pending,Footer link labelled Computer Repairs Richmond
-/home-users/,Old address,,redirect,/computers-repairs-for-home-users/,2,pending,Footer link
-/business/,Old address,,redirect,/computer-repairs-for-business/,2,pending,Footer link
+/?p=4341,Short link,Positions Vacant,redirect,/positions-vacant/,2,done,
+/?p=4799,Short link,BUSINESS,redirect,/computer-repairs-for-business/,2,done,
+/sydney-shop/,Old address,,redirect,/computer-repair-in-richmond/,2,done,Footer link labelled Computer Repairs Richmond
+/home-users/,Old address,,redirect,/computers-repairs-for-home-users/,2,done,Footer link
+/business/,Old address,,redirect,/computer-repairs-for-business/,2,done,Footer link
 /pc-mac-repairs/,Old address,,redirect,/pc-and-mac-repairs-in-sydney/,3,pending,Footer link
-/news-and-reviews/,Old address,,redirect,/news-reviews/,2,pending,Footer link
-/computers-repairs-for-business/,Old address,,redirect,/computer-repairs-for-business/,2,pending,Linked from the home page
+/news-and-reviews/,Old address,,redirect,/news-reviews/,2,done,Footer link
+/computers-repairs-for-business/,Old address,,redirect,/computer-repairs-for-business/,2,done,Linked from the home page
 /penrith/,Old address,,redirect,/computer-repair-in-penrith/,1,done,Linked from an article
 /repair/,Old address,,redirect,/pc-and-mac-repairs-in-sydney/,3,pending,Post type listing
 /accordian/,Old address,,redirect,/services-rates/,1,done,Post type listing
 /category/services/,Old address,,redirect,/services-rates/,1,done,In the sitemap
 /category/uncategorized/,Old address,,redirect,/,1,done,
-/author/lcp/,Old address,,redirect,/news-reviews/,2,pending,In the sitemap
-/author/cale/,Old address,,redirect,/news-reviews/,2,pending,
-/author/brett/,Old address,,redirect,/news-reviews/,2,pending,
-/author/quikclicks/,Old address,,redirect,/news-reviews/,2,pending,
+/author/lcp/,Old address,,redirect,/news-reviews/,2,done,In the sitemap
+/author/cale/,Old address,,redirect,/news-reviews/,2,done,
+/author/brett/,Old address,,redirect,/news-reviews/,2,done,
+/author/quikclicks/,Old address,,redirect,/news-reviews/,2,done,
 /feed/,Old address,,redirect,/feed.xml,1,done,RSS
 /comments/feed/,Old address,,redirect,/feed.xml,1,done,RSS
 /sitemap_index.xml,Old address,,redirect,/sitemap.xml,1,done,
@@ -382,14 +382,14 @@ old_url,type,title,action,new_url,batch,status,note
 /news-and-reviews-sitemap.xml,Old address,,redirect,/sitemap.xml,1,done,
 /category-sitemap.xml,Old address,,redirect,/sitemap.xml,1,done,
 /author-sitemap.xml,Old address,,redirect,/sitemap.xml,1,done,
-/2025/09/16/,Date archive,,redirect,/news-reviews/,2,pending,Linked from an article
-/2025/09/23/,Date archive,,redirect,/news-reviews/,2,pending,Linked from an article
-/2025/10/03/,Date archive,,redirect,/news-reviews/,2,pending,Linked from an article
-/2025/10/09/,Date archive,,redirect,/news-reviews/,2,pending,Linked from an article
-/2025/10/23/,Date archive,,redirect,/news-reviews/,2,pending,Linked from an article
-/2025/11/04/,Date archive,,redirect,/news-reviews/,2,pending,Linked from an article
-/2025/11/21/,Date archive,,redirect,/news-reviews/,2,pending,Linked from an article
-/2026/03/14/,Date archive,,redirect,/news-reviews/,2,pending,Linked from an article
+/2025/09/16/,Date archive,,redirect,/news-reviews/,2,done,Linked from an article
+/2025/09/23/,Date archive,,redirect,/news-reviews/,2,done,Linked from an article
+/2025/10/03/,Date archive,,redirect,/news-reviews/,2,done,Linked from an article
+/2025/10/09/,Date archive,,redirect,/news-reviews/,2,done,Linked from an article
+/2025/10/23/,Date archive,,redirect,/news-reviews/,2,done,Linked from an article
+/2025/11/04/,Date archive,,redirect,/news-reviews/,2,done,Linked from an article
+/2025/11/21/,Date archive,,redirect,/news-reviews/,2,done,Linked from an article
+/2026/03/14/,Date archive,,redirect,/news-reviews/,2,done,Linked from an article
 /espresso/,Attachment,Espresso,redirect,,7,pending,Media page; target to be set in batch 7
 /sandwich/,Attachment,Sandwich,redirect,,7,pending,Media page; target to be set in batch 7
 /coffee/,Attachment,Coffee,redirect,,7,pending,Media page; target to be set in batch 7

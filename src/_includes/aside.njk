@@ -14,9 +14,11 @@
 <li>Covering all Suburbs of Sydney &amp; Richmond</li>
 </ul>
 </section>
+{% if not sidePanel %}
 <section class="latest">
 <h2>Our Latest Article</h2>
 {{ articleCard(collections.articles | last, 3) }}
 </section>
+{% endif %}
 <p class="facebook"><a href="{{ site.facebook }}">{% icon "facebook" %}Like us on Facebook</a></p>
 </aside>
