@@ -31,8 +31,6 @@ Each contains only the site's files, including the hidden `.htaccess`. If your c
 
 ## Go live
 
-Do this after the last batch, when `coverage.csv` has no `pending` rows.
-
 1. Take a SiteGround backup.
 2. Move the WordPress files out of `public_html` into a folder outside it, such as `wordpress-old`. Leave these where they are: `.well-known`, `cgi-bin`, `downloads`, `hawkesbury`, `hawkesbury-`, `melbourne`, the three `google*.html` files, `lcp-signature-app.html`, `novak.html` and `Default.html`.
 3. Extract `lcp-live` into `public_html`. It includes the new `.htaccess` and `sw.js`, which replace the old ones.
@@ -49,4 +47,4 @@ To go back, move the new files out and the WordPress files in, then purge the ca
 | `src/_data/menus.json` | Header and footer menus |
 | `src/news-reviews/` | Articles, one Markdown file each |
 | `src/server/` | `.htaccess`, form handler, service worker, sitemap, robots.txt, llms.txt |
-| `coverage.csv` | Every old address, and its page or redirect |
+| `coverage.csv` | Every old address, and its page or redirect. [COVERAGE.md](COVERAGE.md) sums it up |

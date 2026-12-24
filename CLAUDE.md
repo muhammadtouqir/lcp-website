@@ -5,20 +5,13 @@ Static site for https://littlecomputerpeople.com.au, built with Eleventy from th
 ## How to work
 
 - Always work through pull requests; never merge. The owner merges.
-- The migration goes in batches, one pull request each. Wait for the owner's approval before starting the next batch:
-  1. pilot: `/`, `/services-rates/`, `/computer-repair-in-penrith/`, the newest article, `/contact/`
-  2. other core and location pages
-  3. service pages
-  4. brand repair pages
-  5. `/business/` pages, service posts, `/repair/` articles, Hills District items
-  6. all News & Reviews articles
-  7. redirects and the final coverage report
+- The migration was built in seven stacked pull requests, which are merged in order. Its result is in `COVERAGE.md`.
 - Before opening a pull request, run `npm run build` and `npm run check`.
 - No passwords, keys or customer data in the repository. WordPress files and exports can hold all three, so never commit them.
 
 ## Addresses
 
-- Every old address keeps its exact address or gets one 301. `coverage.csv` lists them all; update it in every batch by setting `status` to `done` and filling in `new_url`. The redirects in `.htaccess` are generated from it, so never write them by hand.
+- Every old address keeps its exact address or gets one 301. `coverage.csv` lists them all. When a page moves or goes, change its row, and point any rows that led to it at the new address so that there is only one hop. The redirects in `.htaccess` are generated from it, so never write them by hand.
 - Documents that pages link to (PDF, Word and so on) stay at the same address.
 - Published items only. Skip WordPress drafts.
 - These stay on the server and are not part of this site. Never create a page or redirect that clashes with them: `.well-known`, `cgi-bin`, `downloads/`, `hawkesbury/`, `hawkesbury-/`, `melbourne/`, the three `google*.html` files, `lcp-signature-app.html`, `novak.html`, `Default.html`.

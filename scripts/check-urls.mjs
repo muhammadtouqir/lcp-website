@@ -1,4 +1,4 @@
-// Asks a server running the live build for every finished address in coverage.csv.
+// Asks a server running the live build for every address in coverage.csv.
 // Usage: node scripts/check-urls.mjs http://localhost:8080
 // A page must answer 200. A redirect must be one 301 that lands on a 200.
 import { request } from 'node:http';
@@ -34,7 +34,7 @@ async function expectRedirect(label, from, to, headers) {
 }
 
 const rows = readCoverage();
-for (const row of rows.filter((r) => r.status === 'done')) {
+for (const row of rows) {
   if (row.action === 'page') {
     const res = await get(row.old_url);
     if (res.status !== 200) problems.push(`${row.old_url}: expected 200, got ${res.status} ${res.location ?? ''}`);
@@ -55,7 +55,7 @@ if (missing.status !== 404) problems.push(`/no-such-page/: expected 404, got ${m
 if ((await get('/')).headers['x-robots-tag']) problems.push('the live build must not send X-Robots-Tag');
 if ((await get('/sw.js')).headers['cache-control'] !== 'no-cache') problems.push('/sw.js must not be cached');
 
-console.log(`${pages} pages and ${redirects} redirects checked; ${rows.filter((r) => r.status === 'pending').length} addresses wait for later batches.`);
+console.log(`${pages} pages and ${redirects} redirects checked; ${rows.length} old addresses in coverage.csv.`);
 if (problems.length) {
   console.error(problems.map((p) => `  ${p}`).join('\n'));
   process.exit(1);

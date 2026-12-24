@@ -4,7 +4,7 @@ import { readCoverage } from '../../scripts/coverage.mjs';
 const literal = (path) => path.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
 export default () => {
-  const rows = readCoverage().filter((r) => r.action === 'redirect' && r.status === 'done');
+  const rows = readCoverage().filter((r) => r.action === 'redirect');
   const byQuery = [];
   const byPath = [];
   for (const { old_url: from, new_url: to } of rows) {

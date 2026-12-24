@@ -26,10 +26,9 @@ const suburbs = JSON.parse(readFileSync('src/_data/suburbs.json', 'utf8'));
 const hidden = new Set(['404.html', 'thank-you/index.html', ...suburbs.filter((s) => s.noindex).map((s) => `${s.slug}/index.html`)]);
 
 const coverage = readCoverage();
-const pending = new Set(coverage.filter((r) => r.status === 'pending').map((r) => r.old_url));
 const problems = [];
-const waiting = new Set();
 
+for (const r of coverage) if (r.status !== 'done' || !r.new_url) problems.push(`coverage.csv: ${r.old_url} is not done`);
 const urls = coverage.map((r) => r.old_url);
 for (const url of urls.filter((u, i) => urls.indexOf(u) !== i)) problems.push(`coverage.csv: ${url} is listed twice`);
 
@@ -71,14 +70,11 @@ for (const target of ['test', 'live']) {
       const wanted = decodeURI(path.endsWith('/') ? `${path.slice(1)}index.html` : path.slice(1));
       if (files.includes(wanted)) {
         if (hash && pages.has(wanted) && !pages.get(wanted).includes(` id="${hash}"`)) report(file, `no such place: ${link}`);
-      } else if (pending.has(path)) waiting.add(path);
-      else report(file, `broken link: ${link}`);
+      } else report(file, `broken link: ${link}`);
     }
   }
 }
 
-console.log(`Links to pages that later batches will add: ${waiting.size}`);
-for (const path of [...waiting].sort()) console.log(`  ${path}`);
 if (problems.length) {
   console.error(`\n${problems.length} problem(s):\n${problems.map((p) => `  ${p}`).join('\n')}`);
   process.exit(1);
