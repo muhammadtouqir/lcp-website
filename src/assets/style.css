@@ -40,6 +40,7 @@ figcaption { font-size: .875rem; }
 .icon { width: 1em; height: 1em; fill: currentColor; vertical-align: -.125em; }
 .wrap { width: min(1140px, 100% - 2.5rem); margin-inline: auto; }
 .skip { position: absolute; left: -999px; background: #fff; padding: .75em 1em; z-index: 10; }
+.hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .skip:focus { left: 0; }
 
 .btn { display: inline-block; border: 2px solid var(--accent); border-radius: 4px; background: var(--accent); color: #10243a; font: 700 .95rem/1.2 "Open Sans", Arial, sans-serif; padding: .85em 1.4em; text-decoration: none; cursor: pointer; }
@@ -151,7 +152,17 @@ th { background: var(--pale); color: var(--primary); }
 .card h2 a, .card h3 a { color: var(--primary); text-decoration: none; }
 .card h2 a::after, .card h3 a::after { content: ""; position: absolute; inset: 0; }
 .card:hover h2 a, .card:hover h3 a { text-decoration: underline; }
-.card .date { margin: auto 0 0; color: var(--primary); font-weight: 600; font-size: .8rem; }
+.post { border-radius: 3px; }
+.post > img { aspect-ratio: 100 / 66; }
+.post .card-body { padding: 40px 30px 14px; font-size: 1rem; line-height: 1.5; }
+.post h2, .post h3 { font-size: 1.3125rem; line-height: 1.2; margin: 0 0 35px; }
+.post h2 a, .post h3 a { color: var(--secondary); }
+.post .card-body p { margin: 0 0 21px; }
+/* Darker than the logo's orange, so that small text is easy to read. */
+.card .read-more { margin: 0; font-size: .75rem; font-weight: 600; text-transform: uppercase; }
+.read-more a { position: relative; z-index: 1; display: inline-block; padding: 4px 0; color: #c4520f; text-decoration: none; }
+.read-more a:hover { color: var(--primary); text-decoration: underline; }
+.post .date { margin: 0; border-top: 1px solid #eaeaea; padding: 15px 30px; color: #000; font-weight: 600; font-size: .75rem; line-height: 1.3; }
 .quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 1.25rem; margin: 1.5rem 0; }
 .quote { border: 2px solid var(--accent); border-radius: var(--radius); padding: 1.2rem 1.4rem; margin: 0; display: flex; flex-direction: column; }
 .quote blockquote { border: 0; padding: 0; margin: 0 0 .8em; font-style: italic; }
