@@ -103,6 +103,7 @@ figcaption { font-size: .875rem; }
 .float-left { float: left; margin: .3rem 1.5rem 1rem 0; }
 .page h2 { clear: both; }
 .cols h2 { clear: none; }
+.article figure img { max-height: 540px; width: auto; }
 .article .wide-img { width: 100%; }
 .panel { background: var(--pale); border-radius: var(--radius); padding: 1.5rem; }
 .panel h2 { font-size: 1.3rem; }

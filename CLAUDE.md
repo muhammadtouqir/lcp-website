@@ -40,4 +40,4 @@ Static site for https://littlecomputerpeople.com.au, built with Eleventy from th
 
 ## Adding a News & Reviews article
 
-Add `src/news-reviews/<address>.md`. The file name becomes the address. Copy the front matter from an existing article: `metaTitle`, `description`, `title`, `date`, `excerpt`, `image` (a file in `src/images/`) and `imageAlt`. The article then appears in the latest article panel, the RSS feed and the sitemap. Start headings inside the article at `##`.
+Add `src/news-reviews/<address>.md`. The file name becomes the address. Copy the front matter from an existing article: `metaTitle`, `description`, `title`, `date`, `excerpt`, `image` (a file in `src/images/`) and `imageAlt`. The article then appears in the latest article panel, the RSS feed and the sitemap. `author` is optional, and so is `cardTitle`, for a listing title that differs from the heading on the page. The picture in `image` is shown at the top of the article, so do not repeat it in the text. Start headings inside the article at `##`.
